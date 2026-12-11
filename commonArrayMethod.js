@@ -1,114 +1,31 @@
-const rawApiData = [
-  {
-    id: "p-001",
-    productName: "Quantum Laptop",
-    category: "Electronics",
-    price: 1200,
-    rating: 4.8,
-    stock: 15,
-  },
-  {
-    id: "p-002",
-    productName: "The Art of Code",
-    category: "Books",
-    price: 45,
-    rating: 4.5,
-    stock: 100,
-  },
-  {
-    id: "p-003",
-    productName: "Cyber Hoodie",
-    category: "Clothing",
-    price: 80,
-    rating: 4.7,
-    stock: 50,
-  },
-  {
-    id: "p-004",
-    productName: "4K Drone",
-    category: "Electronics",
-    price: 650,
-    rating: 4.3,
-    stock: 20,
-  },
-  {
-    id: "p-005",
-    productName: "Basic JavaScript",
-    category: "Books",
-    price: 25,
-    rating: 3.8,
-    stock: 200,
-  },
-  {
-    id: "p-006",
-    productName: "Smart Watch",
-    category: "Electronics",
-    price: 250,
-    rating: 4.7,
-    stock: 70,
-  },
-  {
-    id: "p-007",
-    productName: "Classic T-Shirt",
-    category: "Clothing",
-    price: 30,
-    rating: 4.2,
-    stock: 300,
-  },
-  {
-    id: "p-008",
-    productName: "Design Patterns",
-    category: "Books",
-    price: 55,
-    rating: 4.9,
-    stock: 80,
-  },
-  {
-    id: "p-009",
-    productName: "VR Headset",
-    category: "Electronics",
-    price: 400,
-    rating: 4.6,
-    stock: 30,
-  },
-  {
-    id: "p-010",
-    productName: "USB-C Cable",
-    category: "Electronics",
-    price: 15,
-    rating: 4.0,
-    stock: 500,
-  },
-  {
-    id: "p-011",
-    productName: "Noise-Cancelling Headphones",
-    category: "Electronics",
-    price: 300,
-    rating: 4.7,
-    stock: 40,
-  },
-  {
-    id: "p-012",
-    productName: "Algorithms Explained",
-    category: "Books",
-    price: 50,
-    rating: 4.5,
-    stock: 60,
-  },
-];
+//Some
+// const numbers = [1, 3, 5, 7];
+// let hasEvenNumber = numbers.some((num) => num % 2 === 0);
 
-//?Output=> [{name:"Phone"},{name:"Smart Watch"}]
+// console.log(hasEvenNumber); // true
 
-//*Process
-//TODO Filter=>Electronics
-//TODO Sort by=> Rating
-//TODO Slice=> first 3(top 3)
-//TODO Map => transform object shape to {name:"Name"}
+// Every
+// let hasAllEvenNumbers = numbers.every((num) => num % 2 === 0);
 
-const topElectronicProducts = rawApiData
-  .filter((data) => data.category === "Electronics")
-  .sort((a, b) => b.rating - a.rating)
-  .slice(0, 3)
-  .map((item) => ({ name: item.productName }));
+// console.log(hasAllEvenNumbers); // false
 
-console.log(topElectronicProducts);
+// const currentUser = ["user", "editor", "admin"];
+
+// const featureAccessRoles = ["admin", "manager"];
+
+// const canAccess = currentUser.some((role) => featureAccessRoles.includes(role));
+
+//Array.from()
+
+// const arr = Array.from({ length: 5 }, (_, i) => i);
+// const arr = Array.from([1, 2, 3], (value, i) => value + 1);
+
+// console.log(arr);
+
+const range = (start, stop, step) =>
+  Array.from(
+    { length: Math.ceil((stop - start) / step) },
+    (_, i) => start + i * step,
+  );
+
+console.log(range(1, 10, 2));
